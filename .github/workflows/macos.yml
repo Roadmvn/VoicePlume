@@ -1,0 +1,59 @@
+name: VoicePlume pour Mac
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/macos.yml'
+      - 'Outils/dmg.sh'
+      - 'Outils/Installation/**'
+      - 'Ressources/Info.plist'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: voiceplume-mac-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  mac:
+    if: github.repository == 'Roadmvn/VoicePlume' && github.ref == 'refs/heads/main'
+    runs-on: macos-26
+    timeout-minutes: 55
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Vérifier les outils et les profils
+        run: |
+          test "$(uname -m)" = arm64
+          swift --version
+          python3 -B Outils/tester-preparation.py
+          Outils/tester-profils.sh
+
+      - name: Préparer les dépendances et contrôler leurs empreintes
+        run: python3 -B Outils/preparer.py --llama --modeles "$PWD/Modeles"
+
+      - name: Construire et contrôler l’application autonome
+        run: Outils/construire.sh --personnel --modeles "$PWD/Modeles"
+
+      - name: Créer et tester le DMG
+        if: hashFiles('Outils/dmg.sh') != ''
+        run: bash Outils/dmg.sh
+
+      - name: Publier la version contrôlée
+        if: hashFiles('Outils/dmg.sh') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(plutil -extract CFBundleShortVersionString raw Ressources/Info.plist)
+          cd .construction/livraison
+          shasum -a 256 -c VoicePlume.dmg.sha256
+          gh release create "v$version" VoicePlume.dmg VoicePlume.dmg.sha256 \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "VoicePlume $version pour Mac" --notes-file Installation.md
