@@ -2,7 +2,17 @@
 
 VoicePlume enregistre une réunion sur Mac, sépare les voix et prépare une transcription, un résumé et une liste de tâches en français. Cliquez sur l’heure d’une décision pour retrouver le passage qui la justifie.
 
-L’application fonctionne en local. Les téléchargements se font séparément, pendant la préparation de la première construction.
+[![Télécharger VoicePlume pour Mac (.dmg)](docs/telecharger-mac.svg)](https://github.com/Roadmvn/VoicePlume/releases/latest/download/VoicePlume.dmg)
+
+**Mac à puce Apple · macOS 15 ou ultérieur · 5 Go libres**
+
+Téléchargement de 512 Mo · [Notes de version et empreinte SHA-256](https://github.com/Roadmvn/VoicePlume/releases/latest)
+
+Ouvrez le fichier `VoicePlume.dmg`, puis **Installer VoicePlume**. Choisissez **Applications** ou un dossier personnel où vous pouvez écrire. Si VoicePlume s’y trouve déjà, l’installateur vous demandera de choisir un autre dossier.
+
+L’installateur télécharge le modèle de rédaction Qwen (2,74 Go) depuis Hugging Face et vérifie son empreinte. Ouvrez ensuite **VoicePlume** depuis le Finder. Vos réunions sont traitées hors ligne.
+
+Cette version personnelle porte une signature locale. Elle n’est pas notariée par Apple. Si macOS bloque l’ouverture, consultez [l’aide Apple](https://support.apple.com/fr-fr/guide/mac-help/-mchlp1519/mac).
 
 ![Compte rendu d’une réunion fictive dans VoicePlume](docs/voiceplume.png)
 
@@ -47,7 +57,7 @@ Outils/controler.sh .construction/VoicePlume.app
 open .construction/VoicePlume.app
 ```
 
-Cette application est signée localement pour le Mac qui la construit. La distribution d’un binaire signé avec Developer ID et notarié reste une opération distincte. Pour reconstruire, quittez d’abord l’application. Une construction incomplète laisse la précédente en place.
+Cette construction autonome est signée localement et inclut tous les modèles. La signature Developer ID et la notarisation Apple restent des opérations distinctes. Pour reconstruire, quittez d’abord l’application. Une construction incomplète laisse la précédente en place.
 
 ### Profil et conservation
 
