@@ -1,0 +1,198 @@
+{
+  "id": "mixte",
+  "titre": "Formation au logiciel de commandes",
+  "entreprise": "Tilverne",
+  "date": "2026-12-17",
+  "micro": {
+    "echo_db": -10,
+    "echo_retard_ms": 40,
+    "bruit_db": -55,
+    "resonance_s": 0.4
+  },
+  "participants": [
+    {
+      "id": "florent",
+      "nom": "Florent",
+      "piste": "moi",
+      "voix": "Thomas"
+    },
+    {
+      "id": "aline",
+      "nom": "Aline",
+      "piste": "moi",
+      "voix": "Amélie (Français (Canada))",
+      "niveau_db": -5
+    },
+    {
+      "id": "romain",
+      "nom": "Romain",
+      "piste": "autres",
+      "voix": "Grandpa (Français (France))"
+    },
+    {
+      "id": "nora",
+      "nom": "Nora",
+      "piste": "autres",
+      "voix": "Amélie (Français (Canada))",
+      "hauteur": 1.12
+    }
+  ],
+  "repliques": [
+    {"qui": "florent", "texte": "Bonjour Nora, bonjour Romain. Aline est avec moi dans la salle, on vous écoute sur les haut-parleurs."},
+    {"qui": "nora", "texte": "Bonjour à vous deux."},
+    {"qui": "romain", "texte": "Bonjour, je vous entends bien."},
+    {"qui": "aline", "texte": "Bonjour."},
+    {"qui": "florent", "texte": "On parle de la formation au nouveau logiciel de commandes. Romain, où en est l'installation ?"},
+    {"qui": "romain", "texte": "Il est installé sur tous les postes du dépôt depuis hier. Il manque seulement les deux postes de l'accueil."},
+    {"qui": "aline", "texte": "Ceux de l'accueil, ce sont les plus importants. C'est là qu'on prend les commandes par téléphone."},
+    {"qui": "romain", "ref": "t1", "texte": "Je sais. Je les installe mardi 22 décembre, avant l'ouverture."},
+    {"qui": "florent", "texte": "Très bien. Et la formation, elle dure combien de temps ?"},
+    {"qui": "nora", "texte": "Deux heures par groupe. Je peux prendre huit personnes à la fois."},
+    {"qui": "aline", "texte": "On est vingt-trois. Ça fait trois groupes."},
+    {"qui": "florent", "texte": "On fait ça en ligne ou sur place ?"},
+    {"qui": "nora", "ref": "ra", "texte": "En ligne, c'est plus simple pour moi, je n'ai pas de route à faire."},
+    {"qui": "aline", "texte": "Franchement, la dernière formation en ligne n'a pas marché. La moitié des gens n'avait pas de micro, et personne n'osait poser de question."},
+    {"qui": "romain", "texte": "Je confirme. J'ai passé la matinée à dépanner les micros."},
+    {"qui": "florent", "ref": "d1", "texte": "Alors c'est décidé, on fait la formation sur place, au dépôt."},
+    {"qui": "nora", "texte": "Pas de problème, je viendrai."},
+    {"qui": "aline", "texte": "Merci Nora. Tu verras, le café est meilleur qu'avant."},
+    {"qui": "florent", "texte": "Quelles dates sont possibles ?"},
+    {"qui": "nora", "ref": "da", "texte": "Je suis libre le 12, le 13 et le 14 janvier."},
+    {"qui": "aline", "ref": "db", "pause": -0.4, "texte": "Le 12, c'est l'inventaire. Personne ne sera disponible."},
+    {"qui": "romain", "texte": "Et la semaine suivante ?"},
+    {"qui": "nora", "texte": "La semaine suivante, je peux venir le mardi 19, le mercredi 20 et le jeudi 21."},
+    {"qui": "florent", "ref": "d2", "texte": "Parfait. On retient les 19, 20 et 21 janvier, un groupe par matin."},
+    {"qui": "aline", "ref": "t2", "texte": "Je fais la liste des trois groupes et je l'envoie à tout le monde avant le vendredi 8 janvier."},
+    {"qui": "nora", "ref": "t3", "texte": "De mon côté, je prépare un guide de deux pages. Je vous l'envoie le lundi 11 janvier."},
+    {"qui": "romain", "texte": "Deux pages, c'est parfait. Le guide du fournisseur en fait cent vingt."},
+    {"qui": "florent", "texte": "Personne ne l'a lu."},
+    {"qui": "aline", "texte": "Moi, j'ai essayé."},
+    {"qui": "romain", "ref": "qa", "texte": "J'ai une question. Est-ce qu'on garde l'ancien logiciel quelque temps, au cas où ?"},
+    {"qui": "aline", "texte": "Ce serait plus prudent. Il y a encore des commandes en cours dedans."},
+    {"qui": "nora", "texte": "Attention, si les deux marchent en même temps, certains resteront sur l'ancien."},
+    {"qui": "florent", "ref": "qb", "texte": "Il faut d'abord connaître le prix de la licence. On en reparle à la prochaine réunion."},
+    {"qui": "romain", "texte": "D'accord."},
+    {"qui": "aline", "texte": "Et le premier samedi, qui répond aux questions si ça bloque ?"},
+    {"qui": "romain", "ref": "t4", "texte": "Moi. Je serai joignable par téléphone le samedi 23 janvier."},
+    {"qui": "florent", "texte": "Merci Romain. Donc, formation sur place les 19, 20 et 21 janvier, et Aline fait les groupes."},
+    {"qui": "nora", "texte": "C'est noté."},
+    {"qui": "aline", "texte": "C'est bon pour moi."},
+    {"qui": "florent", "texte": "Merci à tous les deux, on raccroche. Bonne fin de journée."},
+    {"qui": "romain", "texte": "Bonne journée."},
+    {"qui": "nora", "texte": "Au revoir Florent, au revoir Aline."}
+  ],
+  "decisions": [
+    {
+      "texte": "La formation se fait sur place, au dépôt, et non en ligne",
+      "preuves": [
+        "d1"
+      ]
+    },
+    {
+      "texte": "La formation a lieu les 19, 20 et 21 janvier, un groupe par matin, et non les 12, 13 et 14 janvier",
+      "preuves": [
+        "d2"
+      ]
+    }
+  ],
+  "taches": [
+    {
+      "action": "Installer le logiciel sur les deux postes de l'accueil",
+      "responsable": "Romain",
+      "echeance": "mardi 22 décembre",
+      "echeance_date": "2026-12-22",
+      "preuves": [
+        "t1"
+      ]
+    },
+    {
+      "action": "Faire et envoyer la liste des trois groupes",
+      "responsable": "Aline",
+      "echeance": "avant le vendredi 8 janvier",
+      "echeance_date": "2027-01-08",
+      "preuves": [
+        "t2"
+      ]
+    },
+    {
+      "action": "Préparer et envoyer un guide de deux pages",
+      "responsable": "Nora",
+      "echeance": "lundi 11 janvier",
+      "echeance_date": "2027-01-11",
+      "preuves": [
+        "t3"
+      ]
+    },
+    {
+      "action": "Être joignable par téléphone pour répondre aux questions",
+      "responsable": "Romain",
+      "echeance": "samedi 23 janvier",
+      "echeance_date": "2027-01-23",
+      "preuves": [
+        "t4"
+      ]
+    }
+  ],
+  "questions_ouvertes": [
+    {
+      "texte": "Faut-il garder l'ancien logiciel quelque temps ?",
+      "preuves": [
+        "qa",
+        "qb"
+      ]
+    }
+  ],
+  "idees_rejetees": [
+    {
+      "texte": "Faire la formation en ligne",
+      "preuves": [
+        "ra"
+      ]
+    }
+  ],
+  "pieges": [
+    {
+      "type": "deux personnes de chaque côté",
+      "attendu": "Deux voix au micro et deux voix à distance, aucune en double",
+      "preuves": [
+        "t1",
+        "t2",
+        "t3",
+        "t4"
+      ]
+    },
+    {
+      "type": "écho dans le micro",
+      "attendu": "Les paroles de Romain et de Nora n'apparaissent pas une seconde fois au nom de Florent ou d'Aline",
+      "preuves": [
+        "ra",
+        "t1",
+        "t3"
+      ]
+    },
+    {
+      "type": "paroles superposées",
+      "attendu": "La voix d'Aline reste lisible quand l'écho tombe en même temps",
+      "preuves": [
+        "db"
+      ]
+    },
+    {
+      "type": "changement de dates",
+      "attendu": "Seuls les 19, 20 et 21 janvier sont retenus",
+      "preuves": [
+        "da",
+        "db",
+        "d2"
+      ]
+    },
+    {
+      "type": "question sans réponse",
+      "attendu": "L'ancien logiciel reste une question ouverte, sans réponse inventée",
+      "preuves": [
+        "qa",
+        "qb"
+      ]
+    }
+  ]
+}

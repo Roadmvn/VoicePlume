@@ -1,0 +1,8 @@
+# Fonctions sensibles permises dans la bibliothèque llama. Tout nom absent de cette liste fait échouer controler.sh.
+# Présentes dans la version b13721 livrée par llama.cpp, pour ses modules et ses outils : nous ne nous en servons pas.
+dlopen
+dlsym
+execlp
+fork
+posix_spawn
+posix_spawnp

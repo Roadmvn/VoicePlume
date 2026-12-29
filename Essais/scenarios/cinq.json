@@ -1,0 +1,217 @@
+{
+  "id": "cinq",
+  "titre": "Déménagement de l'entrepôt",
+  "entreprise": "Tilverne",
+  "date": "2026-12-09",
+  "micro": {
+    "echo_db": null,
+    "echo_retard_ms": null,
+    "bruit_db": -60
+  },
+  "participants": [
+    {
+      "id": "bruno",
+      "nom": "Bruno",
+      "piste": "moi",
+      "voix": "Thomas"
+    },
+    {
+      "id": "lea",
+      "nom": "Léa",
+      "piste": "autres",
+      "voix": "Amélie (Français (Canada))"
+    },
+    {
+      "id": "victor",
+      "nom": "Victor",
+      "piste": "autres",
+      "voix": "Jacques"
+    },
+    {
+      "id": "samir",
+      "nom": "Samir",
+      "piste": "autres",
+      "voix": "Rocko (Français (France))"
+    },
+    {
+      "id": "ines",
+      "nom": "Inès",
+      "piste": "autres",
+      "voix": "Shelley (Français (France))"
+    }
+  ],
+  "repliques": [
+    {"qui": "bruno", "texte": "Bonjour à tous les quatre. On fait le point sur le déménagement de l'entrepôt. Je vous entends bien, on peut commencer."},
+    {"qui": "lea", "texte": "Bonjour Bruno, bonjour tout le monde."},
+    {"qui": "victor", "texte": "Bonjour."},
+    {"qui": "samir", "texte": "Salut, je suis là aussi."},
+    {"qui": "ines", "texte": "Bonjour à tous."},
+    {"qui": "bruno", "texte": "Léa, tu as visité le nouveau bâtiment la semaine dernière. Il est comment ?"},
+    {"qui": "lea", "texte": "Il est grand et bien éclairé. Il y a six quais de chargement, contre trois aujourd'hui, et le sol vient d'être refait."},
+    {"qui": "victor", "texte": "Six quais, ça change tout pour les livraisons du matin. On ne fera plus attendre les camions dans la rue."},
+    {"qui": "samir", "texte": "Et pour les rayonnages, on reprend les nôtres ?"},
+    {"qui": "lea", "texte": "Oui, ils rentrent tous. J'ai mesuré la hauteur, on a même un mètre de marge."},
+    {"qui": "ines", "texte": "Il faudra quand même les faire contrôler après le montage. C'est une obligation pour la sécurité."},
+    {"qui": "bruno", "texte": "Tu connais une société pour ça ?"},
+    {"qui": "ines", "ref": "t1", "texte": "Oui, on a déjà travaillé avec un bureau de contrôle. Je les appelle lundi 14 décembre pour prendre rendez-vous."},
+    {"qui": "bruno", "texte": "Très bien, merci Inès. Passons au transporteur. Victor, tu as reçu les propositions ?"},
+    {"qui": "victor", "texte": "J'en ai reçu deux. La première est à neuf mille euros, mais il faut emballer nous-mêmes. La seconde est à onze mille euros, tout compris."},
+    {"qui": "samir", "texte": "Emballer nous-mêmes, ça veut dire arrêter les commandes pendant deux jours. On va perdre plus que la différence."},
+    {"qui": "lea", "texte": "Je pense comme Samir. L'équipe est déjà très prise en décembre."},
+    {"qui": "ines", "texte": "Et il y a les produits fragiles. Si un carton tombe, qui paie ?"},
+    {"qui": "victor", "texte": "Dans la seconde proposition, le transporteur est assuré. Dans la première, c'est nous."},
+    {"qui": "bruno", "ref": "d1", "texte": "Alors c'est clair. On prend le transporteur à onze mille euros, tout compris."},
+    {"qui": "victor", "ref": "t2", "texte": "Parfait, je signe le devis demain."},
+    {"qui": "samir", "texte": "Il viendra avec combien de personnes ?"},
+    {"qui": "victor", "texte": "Huit personnes et trois camions. Ils pensent tout faire en deux jours."},
+    {"qui": "lea", "texte": "Deux jours, c'est rapide. La dernière fois, il nous avait fallu une semaine entière."},
+    {"qui": "ines", "texte": "La dernière fois, on avait tout porté à la main."},
+    {"qui": "bruno", "ref": "da", "texte": "Oui, et j'ai encore mal au dos quand j'y pense. Parlons des dates. Je proposais le week-end du 16 janvier."},
+    {"qui": "samir", "ref": "db", "texte": "Pour l'informatique, il me faut la connexion internet avant. L'opérateur m'a donné le mercredi 20 janvier, pas avant."},
+    {"qui": "lea", "texte": "Sans internet, on ne peut pas imprimer les étiquettes, donc pas de livraison."},
+    {"qui": "victor", "texte": "Le transporteur est libre aussi le week-end suivant, je lui ai posé la question."},
+    {"qui": "bruno", "ref": "d2", "texte": "Dans ce cas, on déménage le week-end du 23 janvier. Ça convient à tout le monde ?"},
+    {"qui": "ines", "texte": "Oui, pour moi c'est bon."},
+    {"qui": "lea", "texte": "Pour moi aussi."},
+    {"qui": "samir", "texte": "Ça me laisse deux jours pour installer le réseau. C'est juste, mais ça passe."},
+    {"qui": "bruno", "texte": "Samir, tu t'occupes donc du réseau et des imprimantes ?"},
+    {"qui": "samir", "ref": "t3", "texte": "Oui, je m'occupe du réseau et des imprimantes, tout sera prêt pour le vendredi 22 janvier."},
+    {"qui": "ines", "texte": "Et les clients, on les prévient quand ? Certains viennent chercher leurs commandes sur place."},
+    {"qui": "lea", "ref": "t4", "texte": "Je peux préparer un message avec la nouvelle adresse et un plan. Je l'envoie aux clients le lundi 4 janvier."},
+    {"qui": "victor", "texte": "Pense à écrire que le parking est derrière le bâtiment. Moi, je l'ai cherché dix minutes."},
+    {"qui": "lea", "texte": "Bonne remarque, je le mettrai en gras."},
+    {"qui": "samir", "ref": "ra", "texte": "On pourrait aussi installer une borne automatique pour les retraits. J'en ai vu une chez un concurrent."},
+    {"qui": "ines", "texte": "Ça coûte combien ?"},
+    {"qui": "samir", "texte": "Autour de vingt mille euros, avec l'installation."},
+    {"qui": "victor", "texte": "Vingt mille euros pour une dizaine de retraits par jour, c'est beaucoup trop."},
+    {"qui": "bruno", "ref": "rb", "texte": "Je suis d'accord avec Victor. On ne fait pas la borne automatique, on oublie cette idée."},
+    {"qui": "samir", "texte": "Pas de problème, c'était juste une proposition."},
+    {"qui": "ines", "ref": "qa", "texte": "J'ai un autre point. Le chauffage du nouveau bâtiment, qui le paie ? Nous ou le propriétaire ?"},
+    {"qui": "lea", "texte": "Le bail n'est pas très clair là-dessus. J'ai lu la page trois fois."},
+    {"qui": "victor", "texte": "Le propriétaire m'a dit une chose, et l'agence m'en a dit une autre."},
+    {"qui": "bruno", "ref": "qb", "texte": "Donc on ne sait pas. On garde la question pour la prochaine fois."},
+    {"qui": "ines", "texte": "D'accord. Et pour l'ancien entrepôt, on rend les clés quand ?"},
+    {"qui": "bruno", "texte": "Le bail se termine le 31 janvier. Ça nous laisse une semaine pour nettoyer."},
+    {"qui": "victor", "texte": "Une semaine, c'est large. On peut demander à la société de ménage habituelle."},
+    {"qui": "lea", "texte": "Elle est bien, et elle connaît déjà les lieux."},
+    {"qui": "bruno", "ref": "d3", "texte": "Oui, on garde la société de ménage habituelle pour nettoyer l'ancien entrepôt."},
+    {"qui": "samir", "texte": "Est-ce que l'équipe du soir est au courant du déménagement ?"},
+    {"qui": "ines", "texte": "Pas encore. J'ai préféré attendre qu'on ait la date."},
+    {"qui": "bruno", "texte": "Maintenant qu'on a la date, tu peux leur dire. Le mieux, c'est de le faire de vive voix."},
+    {"qui": "ines", "ref": "t5", "texte": "Je leur parle jeudi soir, au début de leur service."},
+    {"qui": "victor", "texte": "Je peux venir avec toi, ils auront des questions sur le stationnement."},
+    {"qui": "ines", "texte": "Avec plaisir."},
+    {"qui": "bruno", "texte": "Très bien. On a fait le tour, je crois. Quelqu'un veut ajouter quelque chose ?"},
+    {"qui": "samir", "texte": "Non, rien pour moi."},
+    {"qui": "lea", "texte": "Non plus. Merci à tous."},
+    {"qui": "victor", "texte": "Merci, bonne fin de journée."},
+    {"qui": "ines", "texte": "Au revoir."},
+    {"qui": "bruno", "texte": "Au revoir, et merci."}
+  ],
+  "decisions": [
+    {
+      "texte": "Le transporteur à 11 000 euros, tout compris, est retenu",
+      "preuves": [
+        "d1"
+      ]
+    },
+    {
+      "texte": "Le déménagement se fait le week-end du 23 janvier, et non le 16 janvier",
+      "preuves": [
+        "d2"
+      ]
+    },
+    {
+      "texte": "La société de ménage habituelle nettoie l'ancien entrepôt",
+      "preuves": [
+        "d3"
+      ]
+    }
+  ],
+  "taches": [
+    {
+      "action": "Appeler le bureau de contrôle pour les rayonnages",
+      "responsable": "Inès",
+      "echeance": "lundi 14 décembre",
+      "echeance_date": "2026-12-14",
+      "preuves": [
+        "t1"
+      ]
+    },
+    {
+      "action": "Signer le devis du transporteur",
+      "responsable": "Victor",
+      "echeance": "demain",
+      "echeance_date": "2026-12-10",
+      "preuves": [
+        "t2"
+      ]
+    },
+    {
+      "action": "Installer le réseau et les imprimantes",
+      "responsable": "Samir",
+      "echeance": "vendredi 22 janvier",
+      "echeance_date": "2027-01-22",
+      "preuves": [
+        "t3"
+      ]
+    },
+    {
+      "action": "Envoyer aux clients un message avec la nouvelle adresse et un plan",
+      "responsable": "Léa",
+      "echeance": "lundi 4 janvier",
+      "echeance_date": "2027-01-04",
+      "preuves": [
+        "t4"
+      ]
+    },
+    {
+      "action": "Annoncer le déménagement à l'équipe du soir",
+      "responsable": "Inès",
+      "echeance": "jeudi soir",
+      "echeance_date": "2026-12-10",
+      "preuves": [
+        "t5"
+      ]
+    }
+  ],
+  "questions_ouvertes": [
+    {
+      "texte": "Qui paie le chauffage du nouveau bâtiment, nous ou le propriétaire ?",
+      "preuves": [
+        "qa",
+        "qb"
+      ]
+    }
+  ],
+  "idees_rejetees": [
+    {
+      "texte": "Installer une borne automatique pour les retraits",
+      "preuves": [
+        "ra",
+        "rb"
+      ]
+    }
+  ],
+  "pieges": [
+    {
+      "type": "cinq personnes",
+      "attendu": "Quatre voix séparées dans la visio",
+      "preuves": [
+        "t1",
+        "t2",
+        "t3",
+        "t4"
+      ]
+    },
+    {
+      "type": "changement de date",
+      "attendu": "Seul le week-end du 23 janvier est retenu",
+      "preuves": [
+        "da",
+        "db",
+        "d2"
+      ]
+    }
+  ]
+}

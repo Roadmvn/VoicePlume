@@ -1,0 +1,76 @@
+{
+  "id": "courte",
+  "titre": "Accueil des deux stagiaires",
+  "entreprise": "Tilverne",
+  "date": "2026-11-05",
+  "micro": {
+    "echo_db": null,
+    "echo_retard_ms": null,
+    "bruit_db": -65
+  },
+  "participants": [
+    {
+      "id": "hugo",
+      "nom": "Hugo",
+      "piste": "moi",
+      "voix": "Thomas"
+    },
+    {
+      "id": "claire",
+      "nom": "Claire",
+      "piste": "autres",
+      "voix": "Amélie (Français (Canada))"
+    }
+  ],
+  "repliques": [
+    {"qui": "hugo", "texte": "Bonjour Claire, merci d'être là. On a juste un sujet aujourd'hui : l'accueil des deux stagiaires qui arrivent lundi 16 novembre."},
+    {"qui": "claire", "texte": "Bonjour Hugo. Oui, ils commencent à neuf heures. Pour l'instant, rien n'est prêt, ni les bureaux, ni les badges."},
+    {"qui": "hugo", "texte": "D'accord. Côté bureaux, il reste deux places libres au deuxième étage, près de la fenêtre. Est-ce que ça te convient ?"},
+    {"qui": "claire", "texte": "Oui, c'est très bien, ils seront à côté de l'équipe. Et ça évite de déplacer quelqu'un."},
+    {"qui": "hugo", "ref": "d1", "texte": "Alors c'est décidé, on les installe au deuxième étage."},
+    {"qui": "claire", "ref": "t1", "texte": "Parfait. Pour les badges, il faut compter trois jours de fabrication. Je m'en occupe, je fais la demande avant mardi 10 novembre."},
+    {"qui": "hugo", "ref": "t2", "texte": "Merci. Moi, je prépare le programme de leur première semaine, et je te l'envoie vendredi 13 novembre."},
+    {"qui": "claire", "texte": "Très bien. Tu prévois quoi pour le premier jour ?"},
+    {"qui": "hugo", "texte": "Une visite des locaux le matin, un déjeuner avec l'équipe, puis une présentation des outils l'après-midi. Rien de trop chargé."},
+    {"qui": "claire", "texte": "C'est bien. L'année dernière, on avait tout mis le lundi, et les stagiaires étaient perdus dès le premier soir."},
+    {"qui": "hugo", "texte": "Oui, je m'en souviens. Ils avaient rencontré douze personnes dans la même journée, c'était beaucoup trop."},
+    {"qui": "claire", "texte": "Exactement. Là, au moins, ils auront le temps de poser leurs questions."},
+    {"qui": "hugo", "texte": "Et au déjeuner, on sera combien ?"},
+    {"qui": "claire", "texte": "Sept, en les comptant. La cantine est déjà prévenue."},
+    {"qui": "hugo", "texte": "Donc, je récapitule. Les stagiaires s'installent au deuxième étage. Toi, tu demandes les badges avant mardi, et moi, je t'envoie le programme vendredi."},
+    {"qui": "claire", "texte": "C'est bien ça. Je n'ai rien d'autre de mon côté."},
+    {"qui": "hugo", "texte": "Moi non plus. Merci Claire, bonne journée."},
+    {"qui": "claire", "texte": "Merci Hugo, à bientôt."}
+  ],
+  "decisions": [
+    {
+      "texte": "Les deux stagiaires sont installés au deuxième étage",
+      "preuves": [
+        "d1"
+      ]
+    }
+  ],
+  "taches": [
+    {
+      "action": "Demander les badges des stagiaires",
+      "responsable": "Claire",
+      "echeance": "avant mardi 10 novembre",
+      "echeance_date": "2026-11-10",
+      "preuves": [
+        "t1"
+      ]
+    },
+    {
+      "action": "Préparer le programme de la première semaine et l'envoyer à Claire",
+      "responsable": "Hugo",
+      "echeance": "vendredi 13 novembre",
+      "echeance_date": "2026-11-13",
+      "preuves": [
+        "t2"
+      ]
+    }
+  ],
+  "questions_ouvertes": [],
+  "idees_rejetees": [],
+  "pieges": []
+}

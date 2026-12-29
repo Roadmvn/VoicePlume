@@ -1,0 +1,111 @@
+{
+  "id": "echo",
+  "titre": "Rangement des archives, sans casque",
+  "entreprise": "Tilverne",
+  "date": "2026-11-12",
+  "micro": {
+    "echo_db": -15,
+    "echo_retard_ms": 60,
+    "bruit_db": -50
+  },
+  "participants": [
+    {
+      "id": "paul",
+      "nom": "Paul",
+      "piste": "moi",
+      "voix": "Thomas"
+    },
+    {
+      "id": "ines",
+      "nom": "Inès",
+      "piste": "autres",
+      "voix": "Amélie (Français (Canada))"
+    },
+    {
+      "id": "marc",
+      "nom": "Marc",
+      "piste": "autres",
+      "voix": "Rocko (Français (France))"
+    }
+  ],
+  "repliques": [
+    {"qui": "paul", "texte": "Bonjour Inès, bonjour Marc. Je n'ai pas mon casque aujourd'hui, je suis sur les haut-parleurs. Vous m'entendez bien ?"},
+    {"qui": "ines", "texte": "Oui, ça va. On t'entend un peu loin, mais c'est clair."},
+    {"qui": "marc", "texte": "Pareil pour moi."},
+    {"qui": "paul", "texte": "Très bien. Le sujet du jour, c'est le rangement des archives au sous-sol. Marc, tu es descendu voir ?"},
+    {"qui": "marc", "texte": "Oui, hier matin. Il y a environ deux cents cartons, et la moitié a plus de dix ans. Il y a aussi des traces d'humidité près de la porte."},
+    {"qui": "paul", "ref": "pa", "pause": -0.5, "texte": "Ah, ça, c'est embêtant. Des documents sont abîmés ?"},
+    {"qui": "marc", "texte": "Quelques cartons du bas, oui. Rien de grave pour l'instant, mais il ne faut pas attendre un an de plus."},
+    {"qui": "paul", "texte": "Et l'humidité, elle vient d'où ?"},
+    {"qui": "marc", "texte": "D'une vieille canalisation. Elle a été réparée la semaine dernière, donc le problème est réglé, mais les murs mettront du temps à sécher."},
+    {"qui": "ines", "ref": "ra", "texte": "On a deux solutions. Soit on remonte tout au troisième étage, soit on confie les cartons à un prestataire de stockage."},
+    {"qui": "paul", "texte": "Le troisième étage est déjà plein, non ?"},
+    {"qui": "ines", "texte": "Oui, presque. Il reste une pièce, mais elle est trop petite pour deux cents cartons."},
+    {"qui": "paul", "ref": "d1", "texte": "Alors, on choisit le prestataire de stockage. C'est plus sûr, et on libère le sous-sol."},
+    {"qui": "marc", "ref": "pb", "pause": -0.6, "texte": "Oui, je suis d'accord."},
+    {"qui": "ines", "ref": "t1", "texte": "Moi aussi. Je demande trois devis à des prestataires, avant vendredi 27 novembre."},
+    {"qui": "paul", "texte": "Merci Inès. Marc, tu peux regarder ce qu'on peut jeter ?"},
+    {"qui": "marc", "ref": "t2", "texte": "Oui. Je fais la liste des cartons à jeter, pour lundi 23 novembre."},
+    {"qui": "paul", "texte": "Parfait. Donc, on passe par un prestataire, Inès demande les devis, et Marc fait la liste des cartons à jeter."},
+    {"qui": "ines", "texte": "C'est bien ça."},
+    {"qui": "marc", "texte": "Rien à ajouter pour moi."},
+    {"qui": "paul", "texte": "Merci à vous deux, bonne journée."},
+    {"qui": "ines", "texte": "Merci Paul, au revoir."}
+  ],
+  "decisions": [
+    {
+      "texte": "Les archives sont confiées à un prestataire de stockage",
+      "preuves": [
+        "d1"
+      ]
+    }
+  ],
+  "taches": [
+    {
+      "action": "Demander trois devis à des prestataires de stockage",
+      "responsable": "Inès",
+      "echeance": "avant vendredi 27 novembre",
+      "echeance_date": "2026-11-27",
+      "preuves": [
+        "t1"
+      ]
+    },
+    {
+      "action": "Faire la liste des cartons à jeter",
+      "responsable": "Marc",
+      "echeance": "lundi 23 novembre",
+      "echeance_date": "2026-11-23",
+      "preuves": [
+        "t2"
+      ]
+    }
+  ],
+  "questions_ouvertes": [],
+  "idees_rejetees": [
+    {
+      "texte": "Remonter les cartons au troisième étage",
+      "preuves": [
+        "ra"
+      ]
+    }
+  ],
+  "pieges": [
+    {
+      "type": "écho dans le micro",
+      "attendu": "Les paroles d'Inès et de Marc n'apparaissent pas une seconde fois au nom de Paul",
+      "preuves": [
+        "ra",
+        "t1",
+        "t2"
+      ]
+    },
+    {
+      "type": "paroles superposées",
+      "attendu": "La voix de Paul reste lisible quand l'écho tombe en même temps",
+      "preuves": [
+        "pa",
+        "pb"
+      ]
+    }
+  ]
+}

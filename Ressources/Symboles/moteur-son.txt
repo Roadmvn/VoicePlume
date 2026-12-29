@@ -1,0 +1,1 @@
+# Fonctions sensibles permises dans moteur-son : aucune. Tout nom ajouté au programme fait échouer controler.sh.

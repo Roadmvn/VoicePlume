@@ -1,0 +1,46 @@
+Copie de FluidAudio 0.18.8 (Fluid Inference, licence Apache 2.0, fichier LICENSE)
+https://github.com/FluidInference/FluidAudio, commit 7e73ea3099706a21cf06e478c4440d1e9cdd0830
+
+Cette copie ne garde que ce qu'utilise le module Paroles : lire un son préparé avec Parakeet v3, repérer la parole avec
+Silero, séparer les voix avec pyannote community-1 : 36 fichiers Swift sur 389, 5 600 lignes sur 107 000. Les fichiers
+gardés sont restés à leur place d'origine.
+
+Ce qui change le résultat :
+
+1. Sources/FluidAudio/ASR/Parakeet/SlidingWindow/TDT/Decoder/TdtDecoderV3.swift
+   L'identifiant 547 (« so ») est retiré de la liste des mots anglais interdits en français. Il abîmait des mots français :
+   « hier soir » devenait « hier sort ». Mesuré sur 30 minutes de voix de synthèse : 2,4 % de mots faux au lieu de 3,0 %.
+
+2. Sources/FluidAudio/Diarizer/Offline/Clustering/VBxClustering.swift
+   Si le tableau psi n'a pas 128 valeurs, c'est une erreur. L'original le remplaçait par des 1 et séparait mal les voix sans
+   le dire. De même dans AHCClustering.swift : un échec de fastcluster est une erreur, plus un résultat au hasard.
+
+Ce qui ne change pas le résultat, vérifié octet pour octet contre l'original :
+
+3. Mémoire. ChunkProcessor.swift : la dernière passe, qui relit les trous entre les mots, lit le son de chaque trou au moment
+   de le traiter. L'original lisait d'avance le son de tous les trous. OfflineDiarizerTypes.swift : un octet par trame pour
+   dire qui parle, au lieu de tableaux de nombres, et les probabilités que rien ne relisait ne sont plus gardées.
+
+4. Réseau. Tout le téléchargement est retiré : ModelHub, ModelRegistry, HFClient, FileDownloader et le reste de
+   Shared/Download, avec la lecture d'un jeton dans l'environnement. Les modèles s'ouvrent depuis un dossier, ou échouent.
+
+5. Autres modèles et fonctions retirés : synthèse vocale (TTS), mise en forme des nombres (ITN), transcription en direct,
+   autres versions de Parakeet, Nemotron, Canary, Cohere, Paraformer, SenseVoice, LFM3, vocabulaire personnel, Sortformer,
+   LS-EEND, séparation des voix en direct, nettoyage du son, CuaS1, outil en ligne de commande et essais. Dans les fichiers
+   gardés, tout ce qui ne servait qu'à eux est retiré aussi.
+
+6. Conversion du son retirée : seul un WAV de 16 bits, une voie, 16 kHz est accepté, et lu sur place. L'original écrivait
+   une copie convertie dans le dossier temporaire pour les autres formats.
+
+7. Journal et mesures de durée retirés : plus rien ne va dans le journal du Mac ni sur la sortie d'erreur. L'export des
+   empreintes de voix dans un fichier est retiré.
+
+8. Package.swift réduit : rien à télécharger, aucune dépendance.
+
+9. FastClusterWrapper.cpp vérifie le nom de l’option Clang pour le message informatif de sélection de fenv.
+   Aucun changement du calcul des distances ni du regroupement.
+
+Licences des parties encore présentes, dans ThirdPartyLicenses : fastcluster et VBx.
+
+Pour changer de version : reprendre l'original, refaire les points 1 à 9, puis comparer mots.json et separation.json avant et
+après, et relancer les mesures du module Paroles.

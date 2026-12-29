@@ -1,0 +1,51 @@
+{
+  "cinq": {
+    "mots faux, micro": 8,
+    "mots faux, visio": 48,
+    "prises de parole mal attribuées": 10,
+    "prises de parole mal attribuées, micro": 0
+  },
+  "courte": {
+    "mots faux, micro": 2,
+    "mots faux, visio": 6,
+    "prises de parole mal attribuées": 0,
+    "prises de parole mal attribuées, micro": 0
+  },
+  "echo": {
+    "mots faux, micro": 13,
+    "mots faux, visio": 11,
+    "prises de parole mal attribuées": 3,
+    "prises de parole mal attribuées, micro": 0
+  },
+  "equipe": {
+    "mots faux, micro": 19,
+    "mots faux, visio": 45,
+    "prises de parole mal attribuées": 10,
+    "prises de parole mal attribuées, micro": 0
+  },
+  "longue": {
+    "mots faux, micro": 43,
+    "mots faux, visio": 670,
+    "prises de parole mal attribuées": 38
+  },
+  "melangee": {
+    "mots faux, anglais": 6,
+    "mots faux, micro": 4,
+    "mots faux, visio": 70,
+    "prises de parole mal attribuées": 9,
+    "prises de parole mal attribuées, micro": 0
+  },
+  "mixte": {
+    "mots faux, micro": 19,
+    "mots faux, visio": 18,
+    "prises de parole mal attribuées": 2,
+    "prises de parole mal attribuées, micro": 2
+  },
+  "table": {
+    "mots faux, loin du Mac": 24,
+    "mots faux, micro": 57,
+    "mots faux, visio": 0,
+    "prises de parole mal attribuées": 0,
+    "prises de parole mal attribuées, micro": 18
+  }
+}

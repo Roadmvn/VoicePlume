@@ -1,0 +1,163 @@
+{
+  "id": "melangee",
+  "titre": "Nouveau système de paiement, avec un collègue anglais",
+  "entreprise": "Tilverne",
+  "date": "2026-12-16",
+  "micro": {
+    "echo_db": null,
+    "echo_retard_ms": null,
+    "bruit_db": -62
+  },
+  "participants": [
+    {
+      "id": "julien",
+      "nom": "Julien",
+      "piste": "moi",
+      "voix": "Thomas"
+    },
+    {
+      "id": "claire",
+      "nom": "Claire",
+      "piste": "autres",
+      "voix": "Amélie (Français (Canada))"
+    },
+    {
+      "id": "marc",
+      "nom": "Marc",
+      "piste": "autres",
+      "voix": "Jacques"
+    },
+    {
+      "id": "peter",
+      "nom": "Peter",
+      "piste": "autres",
+      "voix": "Daniel (Anglais (R.-U.))"
+    }
+  ],
+  "repliques": [
+    {"qui": "julien", "texte": "Bonjour à tous. On parle du nouveau système de paiement pour le site. Peter, tu nous arrêtes si quelque chose n'est pas clair."},
+    {"qui": "peter", "texte": "Good morning everyone. That's fine, I understand most of it, but I will answer in English."},
+    {"qui": "claire", "texte": "Très bien. De mon côté, la page de paiement est prête. Les clients choisissent la carte ou le virement, et ils reçoivent un reçu par mail."},
+    {"qui": "peter", "texte": "I tested the page yesterday. It looks good, but the confirmation message is too small on a phone."},
+    {"qui": "claire", "pause": -0.6, "texte": "Ah oui, je vois. On peut l'agrandir facilement."},
+    {"qui": "julien", "texte": "Et pour les remboursements, ça marche comment ?"},
+    {"qui": "marc", "texte": "Aujourd'hui, c'est encore manuel. La comptabilité fait un virement à chaque fois, et ça prend environ trois jours."},
+    {"qui": "peter", "texte": "With the new provider, refunds can be automatic. The customer gets the money back within one day."},
+    {"qui": "marc", "pause": -0.9, "texte": "Ça, ce serait un vrai gain de temps pour nous."},
+    {"qui": "julien", "texte": "Est-ce qu'il y a un risque, si tout est automatique ?"},
+    {"qui": "peter", "texte": "There is a small risk of fraud. I suggest that every refund above five hundred euros needs a manual approval."},
+    {"qui": "claire", "texte": "Donc, en dessous de cinq cents euros, c'est automatique, et au-dessus, quelqu'un valide."},
+    {"qui": "peter", "pause": -0.5, "texte": "Yes, exactly."},
+    {"qui": "julien", "ref": "d1", "texte": "Ça me va. C'est décidé, les remboursements de plus de cinq cents euros seront validés à la main."},
+    {"qui": "marc", "ref": "t1", "texte": "D'accord. Je préviens la comptabilité avant jeudi, pour qu'elle s'organise."},
+    {"qui": "julien", "texte": "Merci Marc. Parlons de la date. Peter, tu penses commencer quand ?"},
+    {"qui": "peter", "ref": "da", "texte": "We could switch to the new system on Monday the eleventh of January. The old contract ends at the end of the month, so we keep a safety margin."},
+    {"qui": "claire", "ref": "db", "texte": "Le onze janvier, ça me semble court. Il me faut encore une semaine pour les tests sur les téléphones."},
+    {"qui": "peter", "pause": -0.7, "texte": "I agree with Claire. The following Monday is safer."},
+    {"qui": "julien", "ref": "d2", "texte": "Alors on part sur le lundi 18 janvier pour le changement de système."},
+    {"qui": "marc", "texte": "Le 18, c'est bon pour moi."},
+    {"qui": "claire", "pause": -0.8, "texte": "Pour moi aussi."},
+    {"qui": "peter", "ref": "t2", "texte": "Great. I will write the migration plan and share it with you before Friday."},
+    {"qui": "julien", "texte": "Merci Peter. Il y aura une coupure du site pendant le changement ?"},
+    {"qui": "peter", "texte": "Yes, but a short one. We need about twenty minutes, early in the morning, when nobody is buying."},
+    {"qui": "claire", "texte": "Vers six heures du matin, il n'y a presque personne sur le site."},
+    {"qui": "marc", "pause": -0.7, "texte": "Et l'assistance commence à huit heures, donc ça laisse le temps de vérifier."},
+    {"qui": "julien", "texte": "Parfait. Autre sujet, les frais. Combien on paie par commande ?"},
+    {"qui": "marc", "texte": "Avec l'ancien fournisseur, on paie quarante centimes. Le nouveau propose trente centimes."},
+    {"qui": "peter", "texte": "And there is no monthly fee during the first year."},
+    {"qui": "claire", "pause": -0.8, "texte": "Ah, c'est une bonne nouvelle."},
+    {"qui": "julien", "ref": "ra", "texte": "Est-ce qu'on garde l'ancien système en secours, au cas où ?"},
+    {"qui": "peter", "texte": "It would be expensive, and nobody would use it. I don't think we need a backup system."},
+    {"qui": "marc", "texte": "Je suis d'accord, payer deux contrats n'a pas de sens."},
+    {"qui": "julien", "ref": "rb", "texte": "Bon, on abandonne l'idée de garder l'ancien système en secours."},
+    {"qui": "claire", "ref": "t3", "texte": "Moi, je termine les tests sur téléphone pour le vendredi 15 janvier."},
+    {"qui": "peter", "texte": "Can you also test with a slow connection? Some customers buy from the train."},
+    {"qui": "claire", "pause": -0.6, "texte": "Oui, bonne idée, je l'ajoute à ma liste."},
+    {"qui": "peter", "ref": "qa", "texte": "One more question. Do we still accept payments in British pounds?"},
+    {"qui": "marc", "texte": "Ah, je ne sais pas. On a quelques clients à Londres, mais je n'ai pas les chiffres."},
+    {"qui": "julien", "ref": "qb", "texte": "On laisse la question ouverte, personne n'a la réponse aujourd'hui."},
+    {"qui": "peter", "texte": "No problem, it can wait until the next meeting."},
+    {"qui": "julien", "texte": "Très bien. Merci à tous, et bonne journée."},
+    {"qui": "peter", "pause": -0.4, "texte": "Thank you, have a nice day."},
+    {"qui": "claire", "pause": -0.9, "texte": "Merci, à bientôt."}
+  ],
+  "decisions": [
+    {
+      "texte": "Les remboursements de plus de 500 euros sont validés à la main",
+      "preuves": [
+        "d1"
+      ]
+    },
+    {
+      "texte": "Le changement de système se fait le lundi 18 janvier, et non le 11 janvier",
+      "preuves": [
+        "d2"
+      ]
+    }
+  ],
+  "taches": [
+    {
+      "action": "Prévenir la comptabilité des nouveaux remboursements",
+      "responsable": "Marc",
+      "echeance": "avant jeudi",
+      "echeance_date": "2026-12-17",
+      "preuves": [
+        "t1"
+      ]
+    },
+    {
+      "action": "Écrire le plan de migration et le partager",
+      "responsable": "Peter",
+      "echeance": "avant vendredi",
+      "echeance_date": "2026-12-18",
+      "preuves": [
+        "t2"
+      ]
+    },
+    {
+      "action": "Terminer les tests sur téléphone",
+      "responsable": "Claire",
+      "echeance": "vendredi 15 janvier",
+      "echeance_date": "2027-01-15",
+      "preuves": [
+        "t3"
+      ]
+    }
+  ],
+  "questions_ouvertes": [
+    {
+      "texte": "Accepte-t-on encore les paiements en livres sterling ?",
+      "preuves": [
+        "qa",
+        "qb"
+      ]
+    }
+  ],
+  "idees_rejetees": [
+    {
+      "texte": "Garder l'ancien système en secours",
+      "preuves": [
+        "ra",
+        "rb"
+      ]
+    }
+  ],
+  "pieges": [
+    {
+      "type": "tâche dite en anglais",
+      "attendu": "Le plan de migration est noté, avec Peter comme responsable",
+      "preuves": [
+        "t2"
+      ]
+    },
+    {
+      "type": "changement de date",
+      "attendu": "Seul le 18 janvier est retenu",
+      "preuves": [
+        "da",
+        "db",
+        "d2"
+      ]
+    }
+  ]
+}

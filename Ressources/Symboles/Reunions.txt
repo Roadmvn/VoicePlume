@@ -1,0 +1,5 @@
+# Fonctions sensibles permises dans Reunions. Tout nom absent de cette liste fait échouer controler.sh.
+# Lance les moteurs, et afplay pour l'essai du son de la visio.
+NSTask
+# Ajouté par le compilateur pour lire la version de macOS, absent de nos sources.
+dlsym

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<!-- Garder l’identifiant local pour retrouver le conteneur des installations existantes. -->
+<key>CFBundleIdentifier</key><string>local.reunions</string>
+<key>CFBundleName</key><string>VoicePlume</string>
+<key>CFBundleDisplayName</key><string>VoicePlume</string>
+<key>CFBundleExecutable</key><string>Reunions</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>CFBundleShortVersionString</key><string>0.4.0</string>
+<key>CFBundleVersion</key><string>5</string>
+<key>VoicePlumeUsage</key><string>essai</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundleDevelopmentRegion</key><string>fr</string>
+<key>CFBundleLocalizations</key><array><string>fr</string></array>
+<key>LSMinimumSystemVersion</key><string>15.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+<key>NSMicrophoneUsageDescription</key><string>Pour enregistrer les voix pendant vos réunions. Tout se fait sur ce Mac.</string>
+<key>NSAudioCaptureUsageDescription</key><string>Pour enregistrer aussi les participants à distance. Tout se fait sur ce Mac.</string>
+</dict></plist>

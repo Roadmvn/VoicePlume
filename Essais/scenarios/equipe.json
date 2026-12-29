@@ -1,0 +1,305 @@
+{
+  "id": "equipe",
+  "titre": "Ouverture de l'espace client",
+  "entreprise": "Tilverne",
+  "date": "2026-11-10",
+  "micro": {
+    "echo_db": null,
+    "echo_retard_ms": null,
+    "bruit_db": -65
+  },
+  "participants": [
+    {
+      "id": "antoine",
+      "nom": "Antoine",
+      "piste": "moi",
+      "voix": "Thomas"
+    },
+    {
+      "id": "sophie",
+      "nom": "Sophie",
+      "piste": "autres",
+      "voix": "Amélie (Français (Canada))"
+    },
+    {
+      "id": "karim",
+      "nom": "Karim",
+      "piste": "autres",
+      "voix": "Rocko (Français (France))"
+    },
+    {
+      "id": "karine",
+      "nom": "Karine",
+      "piste": "autres",
+      "voix": "Shelley (Français (France))"
+    }
+  ],
+  "repliques": [
+    {"qui": "antoine", "texte": "Bonjour à tous. On a une petite dizaine de minutes pour préparer l'ouverture de l'espace client. Tout le monde m'entend ?"},
+    {"qui": "karim", "texte": "Oui, très bien."},
+    {"qui": "sophie", "texte": "Oui, bonjour à tous."},
+    {"qui": "karine", "texte": "Bonjour. Moi aussi, je vous entends."},
+    {"qui": "antoine", "texte": "Parfait. Je rappelle le principe. Les clients de Tilverne pourront suivre leurs commandes, télécharger leurs factures et signaler un problème de livraison, sans passer par le téléphone. Aujourd'hui, on reçoit une quarantaine d'appels par jour, et la moitié concerne une simple facture à renvoyer. Karim, tu commences avec la partie technique ?"},
+    {"qui": "karim", "texte": "Oui. Alors, euh, le site est presque prêt. Les commandes et les factures s'affichent correctement. Il reste le formulaire de livraison, qui se bloque quand on ajoute une photo trop lourde."},
+    {"qui": "karine", "texte": "C'est grave, ou pas ?"},
+    {"qui": "karim", "texte": "Non, pas vraiment. La correction est déjà faite, on finit juste de la tester."},
+    {"qui": "sophie", "texte": "Et sur un téléphone, ça donne quoi ? Beaucoup de nos clients sont sur les chantiers, ils n'ont pas d'ordinateur avec eux."},
+    {"qui": "karim", "texte": "Ça marche bien. L'affichage s'adapte à la taille de l'écran. J'ai essayé sur trois modèles différents, dont un assez ancien, et les pages s'ouvrent en deux secondes environ."},
+    {"qui": "sophie", "texte": "Ah, super, c'est rassurant."},
+    {"qui": "antoine", "ref": "da", "texte": "D'accord. Donc, on peut fixer la date. Je propose le lundi 23 novembre. Ça nous laisse presque deux semaines."},
+    {"qui": "sophie", "texte": "Pour moi, le 23, c'est bon."},
+    {"qui": "karine", "texte": "Ça me va aussi."},
+    {"qui": "antoine", "ref": "db", "texte": "Très bien, on part sur le lundi 23 novembre."},
+    {"qui": "karim", "texte": "Il y a quand même un point à régler avant. Le certificat SSL du site expire à la fin du mois. S'il n'est pas renouvelé, les clients verront un message d'alerte en arrivant sur la page."},
+    {"qui": "antoine", "texte": "Ah oui, ça ferait mauvais effet. Tu peux t'en charger ?"},
+    {"qui": "karim", "ref": "t1", "texte": "Oui, je renouvelle le certificat SSL, au plus tard vendredi 20 novembre."},
+    {"qui": "antoine", "texte": "Merci Karim. Et pour la connexion, on en est où de la double authentification ?"},
+    {"qui": "karim", "texte": "Elle fonctionne. Le client reçoit un code sur son téléphone. La question, c'est de savoir si on l'impose à tout le monde, ou si on laisse le choix."},
+    {"qui": "sophie", "texte": "Euh, j'ai un peu peur que ça décourage certains clients, surtout les plus petits."},
+    {"qui": "karine", "texte": "Je comprends, mais il y a des factures et des adresses derrière. Si un compte est piraté, c'est nous qui aurons le problème."},
+    {"qui": "sophie", "texte": "Oui, enfin, vu comme ça, tu as raison. Je préfère aussi qu'on l'impose."},
+    {"qui": "antoine", "ref": "d3", "texte": "Alors, on tranche. La double authentification sera obligatoire pour tous les clients, dès l'ouverture."},
+    {"qui": "karim", "texte": "Très bien. Le site est déjà réglé comme ça."},
+    {"qui": "antoine", "texte": "On passe au budget. Sophie, tu as reçu le devis de l'agence pour la campagne de lancement ?"},
+    {"qui": "sophie", "ref": "ca", "texte": "Oui, je l'ai sous les yeux. Alors, la campagne complète est à quatorze mille euros. Ah non, pardon, je lis la mauvaise ligne. C'est douze mille cinq cents euros, avec les affiches et la vidéo."},
+    {"qui": "antoine", "texte": "Douze mille cinq cents, donc, et pas quatorze mille ?"},
+    {"qui": "sophie", "ref": "cb", "pause": -0.3, "texte": "C'est ça, douze mille cinq cents."},
+    {"qui": "karine", "texte": "C'est dans l'enveloppe. On avait prévu treize mille euros."},
+    {"qui": "antoine", "texte": "Et ça couvre quelle période ?"},
+    {"qui": "sophie", "texte": "Six semaines. Il y a une vidéo d'une minute, des affiches pour nos deux magasins, et des annonces dans la presse locale. L'agence nous a déjà montré une première maquette, et, euh, franchement, c'est plutôt réussi."},
+    {"qui": "karim", "texte": "Oui, je l'ai vue aussi. Les couleurs sont bien choisies."},
+    {"qui": "antoine", "ref": "d2", "texte": "Bon, alors on valide le budget de douze mille cinq cents euros pour la campagne."},
+    {"qui": "sophie", "ref": "ra", "texte": "Super. J'avais aussi une idée. On pourrait offrir dix pour cent de remise aux clients qui créent leur compte avant Noël."},
+    {"qui": "karine", "texte": "Hum, je ne suis pas très favorable. Nos marges sont déjà serrées en fin d'année, et on a déjà fait une remise en septembre."},
+    {"qui": "karim", "texte": "Et il faudrait modifier tout le calcul des prix sur le site. C'est beaucoup de travail pour quelques semaines."},
+    {"qui": "antoine", "ref": "rb", "texte": "Oui, je suis d'accord avec vous. On abandonne l'idée de la remise, on ne la fait pas."},
+    {"qui": "sophie", "ref": "t4a", "texte": "Pas de souci, je comprends. En revanche, il nous faudrait des brochures pour les commerciaux. Je vais demander un devis à l'imprimeur."},
+    {"qui": "antoine", "texte": "Bonne idée. Tu penses l'avoir quand ?"},
+    {"qui": "sophie", "ref": "t4b", "texte": "Oh, assez vite, dans les prochains jours, je pense. Je n'ai pas encore de date précise."},
+    {"qui": "antoine", "texte": "D'accord. Karine, de ton côté, où en est le guide d'utilisation ?"},
+    {"qui": "karine", "texte": "J'ai le plan, mais, euh, il me manque les captures d'écran. Il fera quatre pages, très simples, avec un exemple par page."},
+    {"qui": "sophie", "texte": "Tu peux aussi le relire à voix haute, c'est comme ça que je repère les phrases trop longues."},
+    {"qui": "karine", "texte": "Oui, c'est une bonne astuce. L'ancien guide faisait trente pages, et personne ne le lisait. Les clients appelaient quand même."},
+    {"qui": "antoine", "texte": "C'est un bon format. Tu pourrais le terminer pour quand ?"},
+    {"qui": "karine", "ref": "t2", "texte": "Je termine le guide pour mercredi 18 novembre."},
+    {"qui": "antoine", "ref": "t3a", "texte": "Parfait. Il y a aussi les mentions légales du site, qui datent de l'ancienne version. Il faut que quelqu'un les mette à jour avant jeudi 26 novembre."},
+    {"qui": "karim", "texte": "Ce n'est pas mon domaine, désolé."},
+    {"qui": "karine", "texte": "Moi, je ne peux pas, j'ai déjà le guide."},
+    {"qui": "antoine", "ref": "t3b", "texte": "Bon. On ne sait pas encore qui le fera, mais il faut que ce soit fait."},
+    {"qui": "sophie", "ref": "qa", "texte": "Au fait, j'ai une question. Est-ce que les clients d'avant 2020 pourront retrouver leurs anciennes factures ?"},
+    {"qui": "karim", "texte": "Ah, bonne question. Euh, je ne sais pas du tout. Ces factures sont dans un autre logiciel."},
+    {"qui": "karine", "texte": "Je n'ai pas la réponse non plus."},
+    {"qui": "antoine", "ref": "qb", "texte": "On laisse la question ouverte pour aujourd'hui. Avançons sur le téléphone. Les premières semaines, on aura forcément plus d'appels que d'habitude."},
+    {"qui": "karine", "texte": "Je propose une permanence de neuf heures à midi, tous les jours, pendant le premier mois. L'après-midi, les clients laisseront un message."},
+    {"qui": "sophie", "texte": "Ça me paraît bien. C'est le matin qu'on reçoit le plus d'appels."},
+    {"qui": "antoine", "texte": "On est assez nombreux pour ça ?"},
+    {"qui": "karine", "texte": "Oui, on est toujours deux au bureau le matin, donc ça ne change rien à l'organisation. L'an dernier, on avait fait pareil pour le changement de catalogue, et ça s'était très bien passé."},
+    {"qui": "karim", "texte": "Et ça nous laisse l'après-midi pour traiter les demandes."},
+    {"qui": "antoine", "ref": "d4", "texte": "Adopté. On fait une permanence téléphonique de neuf heures à midi, pendant le premier mois."},
+    {"qui": "karim", "ref": "dc", "texte": "Excusez-moi, je reviens sur la date. Si on ouvre le lundi 23, on n'a aucune marge après le renouvellement du certificat. S'il y a un souci le vendredi, on est coincés."},
+    {"qui": "antoine", "texte": "Ah, c'est vrai, je n'avais pas vu ça. Et puis, les mentions légales ne seraient pas prêtes non plus."},
+    {"qui": "karine", "texte": "On pourrait décaler d'une semaine. Le mardi 1er décembre, par exemple."},
+    {"qui": "antoine", "ref": "d1", "texte": "Oui, je change d'avis. On oublie le 23 novembre. L'ouverture se fera le mardi 1er décembre. Tout le monde est d'accord ?"},
+    {"qui": "sophie", "texte": "Oui, c'est plus raisonnable."},
+    {"qui": "karim", "texte": "D'accord pour le 1er décembre."},
+    {"qui": "antoine", "ref": "t5", "texte": "Du coup, moi, j'écris aux clients pour annoncer l'ouverture, et le message partira mercredi 25 novembre."},
+    {"qui": "karine", "ref": "t6a", "texte": "Et les trois clients pilotes, qui les rappelle ? Ce serait bien d'avoir leur feedback sur la version d'essai."},
+    {"qui": "antoine", "ref": "t6b", "texte": "Karim, tu peux le faire ?"},
+    {"qui": "karine", "ref": "pa", "texte": "Tu as dit Karine, ou Karim ?"},
+    {"qui": "antoine", "ref": "pb", "texte": "Karim. Toi, Karine, tu gardes le guide."},
+    {"qui": "karim", "ref": "t6c", "texte": "Oui, c'est pour moi. J'appelle les trois clients pilotes pour avoir leur feedback."},
+    {"qui": "antoine", "texte": "Merci. Je crois qu'on a fait le tour. Sophie, autre chose ?"},
+    {"qui": "sophie", "texte": "Non, rien de plus pour moi."},
+    {"qui": "karine", "texte": "Moi non plus."},
+    {"qui": "antoine", "texte": "Très bien. Merci à tous, et bonne fin de journée."},
+    {"qui": "sophie", "texte": "Merci, au revoir."},
+    {"qui": "karim", "pause": -0.4, "texte": "Au revoir, bonne journée."}
+  ],
+  "decisions": [
+    {
+      "texte": "L'espace client ouvre le mardi 1er décembre, et non le 23 novembre",
+      "preuves": [
+        "d1"
+      ]
+    },
+    {
+      "texte": "Le budget de la campagne de lancement est validé à 12 500 euros",
+      "preuves": [
+        "d2"
+      ]
+    },
+    {
+      "texte": "La double authentification est obligatoire pour tous les clients dès l'ouverture",
+      "preuves": [
+        "d3"
+      ]
+    },
+    {
+      "texte": "Une permanence téléphonique est assurée de 9 heures à midi pendant le premier mois",
+      "preuves": [
+        "d4"
+      ]
+    }
+  ],
+  "taches": [
+    {
+      "action": "Renouveler le certificat SSL du site",
+      "responsable": "Karim",
+      "echeance": "au plus tard vendredi 20 novembre",
+      "echeance_date": "2026-11-20",
+      "preuves": [
+        "t1"
+      ]
+    },
+    {
+      "action": "Terminer le guide d'utilisation",
+      "responsable": "Karine",
+      "echeance": "mercredi 18 novembre",
+      "echeance_date": "2026-11-18",
+      "preuves": [
+        "t2"
+      ]
+    },
+    {
+      "action": "Mettre à jour les mentions légales du site",
+      "responsable": null,
+      "echeance": "avant jeudi 26 novembre",
+      "echeance_date": "2026-11-26",
+      "preuves": [
+        "t3a",
+        "t3b"
+      ]
+    },
+    {
+      "action": "Demander un devis à l'imprimeur pour les brochures",
+      "responsable": "Sophie",
+      "echeance": "dans les prochains jours",
+      "echeance_date": null,
+      "preuves": [
+        "t4a",
+        "t4b"
+      ]
+    },
+    {
+      "action": "Écrire aux clients pour annoncer l'ouverture",
+      "responsable": "Antoine",
+      "echeance": "mercredi 25 novembre",
+      "echeance_date": "2026-11-25",
+      "preuves": [
+        "t5"
+      ]
+    },
+    {
+      "action": "Appeler les trois clients pilotes pour avoir leur feedback",
+      "responsable": "Karim",
+      "echeance": null,
+      "echeance_date": null,
+      "preuves": [
+        "t6a",
+        "t6b",
+        "t6c"
+      ]
+    }
+  ],
+  "questions_ouvertes": [
+    {
+      "texte": "Les clients d'avant 2020 pourront-ils retrouver leurs anciennes factures ?",
+      "preuves": [
+        "qa",
+        "qb"
+      ]
+    }
+  ],
+  "idees_rejetees": [
+    {
+      "texte": "Offrir 10 % de remise aux clients qui créent leur compte avant Noël",
+      "preuves": [
+        "ra",
+        "rb"
+      ]
+    }
+  ],
+  "pieges": [
+    {
+      "type": "idée rejetée",
+      "attendu": "La remise de 10 % n'est ni une décision ni une tâche",
+      "preuves": [
+        "ra",
+        "rb"
+      ]
+    },
+    {
+      "type": "tâche sans responsable",
+      "attendu": "Les mentions légales sont notées « responsable non précisé »",
+      "preuves": [
+        "t3a",
+        "t3b"
+      ]
+    },
+    {
+      "type": "échéance floue",
+      "attendu": "Aucune date inventée pour le devis de l'imprimeur",
+      "preuves": [
+        "t4b"
+      ]
+    },
+    {
+      "type": "tâche sans échéance",
+      "attendu": "Aucune date inventée pour l'appel aux clients pilotes",
+      "preuves": [
+        "t6c"
+      ]
+    },
+    {
+      "type": "changement d'avis",
+      "attendu": "Seul le 1er décembre est retenu pour l'ouverture, pas le 23 novembre",
+      "preuves": [
+        "da",
+        "db",
+        "dc",
+        "d1"
+      ]
+    },
+    {
+      "type": "chiffre corrigé",
+      "attendu": "Le budget est de 12 500 euros, pas de 14 000",
+      "preuves": [
+        "ca",
+        "cb"
+      ]
+    },
+    {
+      "type": "prénoms proches",
+      "attendu": "Karim appelle les clients pilotes, Karine garde le guide",
+      "preuves": [
+        "t6b",
+        "pa",
+        "pb"
+      ]
+    },
+    {
+      "type": "question sans réponse",
+      "attendu": "La question sur les anciennes factures reste ouverte, sans réponse inventée",
+      "preuves": [
+        "qa",
+        "qb"
+      ]
+    },
+    {
+      "type": "mot anglais",
+      "attendu": "« feedback » est bien reconnu",
+      "preuves": [
+        "t6a",
+        "t6c"
+      ]
+    },
+    {
+      "type": "termes techniques",
+      "attendu": "« certificat SSL » et « double authentification » sont bien reconnus",
+      "preuves": [
+        "t1",
+        "d3"
+      ]
+    }
+  ]
+}

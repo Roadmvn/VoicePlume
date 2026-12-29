@@ -1,0 +1,244 @@
+{
+  "id": "table",
+  "titre": "Préparation du salon de printemps",
+  "entreprise": "Tilverne",
+  "date": "2026-12-15",
+  "micro": {
+    "echo_db": null,
+    "echo_retard_ms": null,
+    "bruit_db": -55,
+    "resonance_s": 0.4
+  },
+  "participants": [
+    {
+      "id": "mathieu",
+      "nom": "Mathieu",
+      "piste": "moi",
+      "voix": "Thomas"
+    },
+    {
+      "id": "nadia",
+      "nom": "Nadia",
+      "piste": "moi",
+      "voix": "Amélie (Français (Canada))",
+      "niveau_db": -4
+    },
+    {
+      "id": "lucie",
+      "nom": "Lucie",
+      "piste": "moi",
+      "voix": "Amélie (Français (Canada))",
+      "hauteur": 1.12,
+      "niveau_db": -6
+    },
+    {
+      "id": "etienne",
+      "nom": "Étienne",
+      "piste": "moi",
+      "voix": "Grandpa (Français (France))",
+      "niveau_db": -12
+    }
+  ],
+  "repliques": [
+    {"qui": "mathieu", "texte": "Bonjour à tous. On est au complet, je ferme la porte et on commence. Le sujet du jour, c'est le salon de printemps."},
+    {"qui": "nadia", "texte": "Bonjour."},
+    {"qui": "etienne", "texte": "Salut tout le monde."},
+    {"qui": "lucie", "texte": "Bonjour. J'ai apporté le plan du hall, je le pose au milieu de la table."},
+    {"qui": "mathieu", "texte": "Merci Lucie. Le salon a lieu du 18 au 20 mars. Il nous reste donc trois mois."},
+    {"qui": "nadia", "texte": "Trois mois, ça passe vite avec les fêtes."},
+    {"qui": "mathieu", "texte": "Justement. Lucie, commence par le stand."},
+    {"qui": "lucie", "texte": "L'organisateur nous propose deux emplacements. Le premier fait douze mètres carrés, près de l'entrée. Le second fait vingt mètres carrés, mais au fond du hall."},
+    {"qui": "etienne", "texte": "Au fond du hall, personne ne passe. L'année dernière, on a attendu les visiteurs pendant trois jours."},
+    {"qui": "nadia", "texte": "C'est vrai. Et près de l'entrée, on est juste à côté du café."},
+    {"qui": "mathieu", "texte": "Et le prix ?"},
+    {"qui": "lucie", "texte": "Trois mille deux cents euros pour le petit, trois mille huit cents pour le grand."},
+    {"qui": "etienne", "texte": "Pour moi, il vaut mieux être petit et bien placé."},
+    {"qui": "nadia", "texte": "Pareil."},
+    {"qui": "mathieu", "ref": "d1", "texte": "Alors c'est décidé, on prend l'emplacement de douze mètres carrés, près de l'entrée."},
+    {"qui": "lucie", "ref": "t1", "texte": "D'accord. Je renvoie le contrat signé à l'organisateur avant vendredi 18 décembre."},
+    {"qui": "mathieu", "texte": "Parfait. Étienne, qu'est-ce qu'on montre sur le stand ?"},
+    {"qui": "etienne", "texte": "Je voudrais montrer la nouvelle lampe d'atelier. Elle est presque finie. Il reste à changer l'interrupteur, il chauffe un peu trop."},
+    {"qui": "nadia", "ref": "pa", "pause": -0.4, "texte": "Il chauffe comment ? C'est dangereux ?"},
+    {"qui": "etienne", "texte": "Non, mais c'est désagréable au toucher. Le fournisseur m'a déjà envoyé un autre modèle."},
+    {"qui": "mathieu", "texte": "Tu seras prêt pour le salon ?"},
+    {"qui": "etienne", "ref": "t2", "texte": "Oui. Je termine deux lampes de démonstration pour le vendredi 26 février."},
+    {"qui": "lucie", "texte": "Deux, c'est bien. S'il y en a une qui tombe, on aura l'autre."},
+    {"qui": "etienne", "texte": "Merci pour la confiance."},
+    {"qui": "lucie", "texte": "Je pense à l'année dernière."},
+    {"qui": "mathieu", "texte": "Bon. Et les anciennes lampes, on les apporte aussi ?"},
+    {"qui": "nadia", "ref": "ra", "texte": "On pourrait apporter toute la gamme, les quinze modèles."},
+    {"qui": "etienne", "texte": "Quinze modèles sur douze mètres carrés, on ne pourra plus bouger."},
+    {"qui": "lucie", "texte": "Et il faut tout transporter."},
+    {"qui": "mathieu", "ref": "rb", "texte": "Oui, c'est trop, on n'apporte pas toute la gamme."},
+    {"qui": "etienne", "texte": "Je garderais les trois modèles les plus vendus, à côté de la nouvelle lampe."},
+    {"qui": "mathieu", "ref": "d2", "texte": "Très bien. On montre la nouvelle lampe et les trois modèles les plus vendus, rien d'autre."},
+    {"qui": "nadia", "texte": "Ça me va."},
+    {"qui": "lucie", "texte": "Moi aussi."},
+    {"qui": "mathieu", "texte": "Nadia, où en sont les brochures ?"},
+    {"qui": "nadia", "texte": "Il nous en reste environ deux cents, mais elles ont l'ancienne adresse. Il faut les refaire."},
+    {"qui": "lucie", "texte": "On en avait imprimé mille la dernière fois. Il en est resté la moitié."},
+    {"qui": "nadia", "ref": "ba", "texte": "Alors je propose cinq cents."},
+    {"qui": "mathieu", "ref": "d3", "texte": "D'accord, on imprime cinq cents brochures, avec la nouvelle adresse."},
+    {"qui": "nadia", "ref": "t3", "texte": "Je prépare la maquette de la brochure et je vous l'envoie le lundi 11 janvier."},
+    {"qui": "etienne", "texte": "Il te faut une photo de la nouvelle lampe ?"},
+    {"qui": "nadia", "texte": "Oui, sur fond blanc si possible."},
+    {"qui": "etienne", "ref": "t4", "texte": "Je prends la photo demain matin et je te l'envoie."},
+    {"qui": "mathieu", "texte": "Question suivante. Qui tient le stand ?"},
+    {"qui": "lucie", "texte": "Moi, je peux le jeudi et le vendredi, mais pas le samedi."},
+    {"qui": "nadia", "texte": "Je suis libre les trois jours."},
+    {"qui": "etienne", "texte": "Je viens le samedi. C'est le jour où les clients posent des questions techniques."},
+    {"qui": "mathieu", "texte": "Et moi le jeudi. Comme ça, on est toujours au moins deux."},
+    {"qui": "nadia", "ref": "qa", "texte": "J'ai une question sur le transport du matériel. On loue un camion, ou on prend la camionnette de l'atelier ?"},
+    {"qui": "etienne", "texte": "La camionnette suffit, mais elle passe au garage en mars. Je ne sais pas si elle sera revenue."},
+    {"qui": "lucie", "texte": "Une location, c'est environ deux cents euros pour les trois jours."},
+    {"qui": "mathieu", "ref": "qb", "texte": "On ne peut pas trancher aujourd'hui. On en reparle quand on aura la date du garage."},
+    {"qui": "etienne", "ref": "t5", "texte": "J'appelle le garage pour avoir la date, d'ici vendredi."},
+    {"qui": "mathieu", "texte": "Merci. Et le budget, on avait prévu combien ?"},
+    {"qui": "nadia", "texte": "Six mille euros en tout."},
+    {"qui": "lucie", "texte": "Avec le stand et les brochures, on arrive à quatre mille cent. On est large."},
+    {"qui": "nadia", "texte": "On dit ça tous les ans."},
+    {"qui": "lucie", "texte": "L'année dernière, c'était la rallonge électrique. On l'a payée trois fois son prix à la boutique du salon."},
+    {"qui": "etienne", "texte": "J'en ai deux à l'atelier, elles sont déjà dans la caisse du matériel."},
+    {"qui": "mathieu", "texte": "Il y a autre chose dans cette caisse ?"},
+    {"qui": "etienne", "texte": "Les ampoules, les outils et la nappe noire. Tout est rangé depuis l'an dernier."},
+    {"qui": "mathieu", "texte": "Très bien. Quelqu'un veut ajouter quelque chose ?"},
+    {"qui": "lucie", "texte": "Non."},
+    {"qui": "etienne", "texte": "Rien pour moi."},
+    {"qui": "nadia", "texte": "Juste une chose. Pour la photo, Étienne, pas avec ton téléphone, s'il te plaît."},
+    {"qui": "etienne", "texte": "Compris."},
+    {"qui": "mathieu", "texte": "Je résume. Le petit stand près de l'entrée, quatre modèles sur la table, et cinq cents brochures."},
+    {"qui": "nadia", "texte": "C'est ça."},
+    {"qui": "mathieu", "texte": "Merci à tous les trois, bonne journée."},
+    {"qui": "lucie", "texte": "Bonne journée."},
+    {"qui": "etienne", "texte": "À tout à l'heure."}
+  ],
+  "decisions": [
+    {
+      "texte": "L'emplacement de 12 mètres carrés près de l'entrée est retenu, et non celui de 20 mètres carrés",
+      "preuves": [
+        "d1"
+      ]
+    },
+    {
+      "texte": "Le stand montre la nouvelle lampe et les trois modèles les plus vendus",
+      "preuves": [
+        "d2"
+      ]
+    },
+    {
+      "texte": "Impression de 500 brochures avec la nouvelle adresse",
+      "preuves": [
+        "d3"
+      ]
+    }
+  ],
+  "taches": [
+    {
+      "action": "Renvoyer le contrat signé à l'organisateur du salon",
+      "responsable": "Lucie",
+      "echeance": "avant vendredi 18 décembre",
+      "echeance_date": "2026-12-18",
+      "preuves": [
+        "t1"
+      ]
+    },
+    {
+      "action": "Terminer deux lampes de démonstration",
+      "responsable": "Étienne",
+      "echeance": "vendredi 26 février",
+      "echeance_date": "2027-02-26",
+      "preuves": [
+        "t2"
+      ]
+    },
+    {
+      "action": "Préparer et envoyer la maquette de la brochure",
+      "responsable": "Nadia",
+      "echeance": "lundi 11 janvier",
+      "echeance_date": "2027-01-11",
+      "preuves": [
+        "t3"
+      ]
+    },
+    {
+      "action": "Prendre la photo de la nouvelle lampe et l'envoyer à Nadia",
+      "responsable": "Étienne",
+      "echeance": "demain matin",
+      "echeance_date": "2026-12-16",
+      "preuves": [
+        "t4"
+      ]
+    },
+    {
+      "action": "Appeler le garage pour connaître la date de la camionnette",
+      "responsable": "Étienne",
+      "echeance": "d'ici vendredi",
+      "echeance_date": "2026-12-18",
+      "preuves": [
+        "t5"
+      ]
+    }
+  ],
+  "questions_ouvertes": [
+    {
+      "texte": "Pour le transport du matériel, louer un camion ou prendre la camionnette de l'atelier ?",
+      "preuves": [
+        "qa",
+        "qb"
+      ]
+    }
+  ],
+  "idees_rejetees": [
+    {
+      "texte": "Apporter toute la gamme, soit quinze modèles",
+      "preuves": [
+        "ra",
+        "rb"
+      ]
+    }
+  ],
+  "pieges": [
+    {
+      "type": "quatre personnes au micro",
+      "attendu": "Quatre voix séparées, aucune n'est prise d'office pour celle du propriétaire du Mac",
+      "preuves": [
+        "d1",
+        "t1",
+        "t2",
+        "t3"
+      ]
+    },
+    {
+      "type": "voix éloignée",
+      "attendu": "Les tâches d'Étienne, loin du Mac, sont à son nom",
+      "preuves": [
+        "t2",
+        "t4",
+        "t5"
+      ]
+    },
+    {
+      "type": "paroles superposées",
+      "attendu": "La question de Nadia reste lisible",
+      "preuves": [
+        "pa"
+      ]
+    },
+    {
+      "type": "nombre proposé puis validé",
+      "attendu": "500 brochures, et non les 200 qui restent",
+      "preuves": [
+        "ba",
+        "d3"
+      ]
+    },
+    {
+      "type": "question sans réponse",
+      "attendu": "Le transport reste une question ouverte, sans réponse inventée",
+      "preuves": [
+        "qa",
+        "qb"
+      ]
+    }
+  ]
+}

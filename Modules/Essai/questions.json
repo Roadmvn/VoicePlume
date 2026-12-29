@@ -1,0 +1,15 @@
+{
+  "reunions": ["courte", "echo", "equipe", "melangee", "cinq"],
+  "questions": [
+    {"texte": "À quel étage les stagiaires sont-ils installés ?", "reunion": "courte", "attendus": ["deuxième|2e|2ème"]},
+    {"texte": "Où vont aller les cartons d'archives ?", "reunion": "echo", "attendus": ["prestataire|stockage"]},
+    {"texte": "Quand l'espace client va-t-il ouvrir ?", "reunion": "equipe", "attendus": ["1er décembre|premier décembre|1 décembre"]},
+    {"texte": "Quel est le budget de la campagne de lancement ?", "reunion": "equipe", "attendus": ["12 500|12500|12.500|douze mille cinq cents"]},
+    {"texte": "Qui doit renouveler le certificat du site ?", "reunion": "equipe", "attendus": ["Karim"]},
+    {"texte": "À partir de quel montant faut-il valider un remboursement à la main ?", "reunion": "melangee", "attendus": ["500|cinq cents"]},
+    {"texte": "Quel week-end l'entrepôt déménage-t-il ?", "reunion": "cinq", "attendus": ["23 janvier"]},
+    {"texte": "Combien coûte le transporteur choisi pour le déménagement ?", "reunion": "cinq", "attendus": ["11 000|11000|11.000|onze mille"]},
+    {"texte": "Quel est le loyer du nouvel entrepôt ?"},
+    {"texte": "Qui a été nommé directeur commercial ?"}
+  ]
+}

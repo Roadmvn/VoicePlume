@@ -1,0 +1,42 @@
+.DS_Store
+.build/
+.construction/
+/*.png
+*.log
+
+# Modèles : téléchargés à part, contrôlés par Ressources/manifeste.json
+/Modeles/
+*.gguf
+*.mlmodelc/
+
+# Règles validées par la conformité : données de l'entreprise
+conformite.json
+Notice.txt
+
+# Dépendances locales, sons synthétiques régénérables et livraisons
+/Modules/MoteurTexte/Briques/
+/Essais/sons/
+*.app/
+*.pkg
+*.zip
+*.dSYM/
+*.xcresult/
+__pycache__/
+*.pyc
+
+# Dossiers de travail locaux et configurations privées
+/.agents/
+/.claude/
+/.specify/
+/.ai-skills.json
+/AGENTS.md
+/CLAUDE.md
+/decisions.md
+/specs/
+*.noindex/
+*.caf
+*.wav
+*.m4a
+*.docx
+.env
+.env.*
