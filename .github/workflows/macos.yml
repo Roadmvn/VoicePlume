@@ -14,7 +14,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: voiceplume-mac-${{ github.ref }}
+  group: voiceplume-publication-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -35,6 +35,10 @@ jobs:
           swift --version
           python3 -B Outils/tester-preparation.py
           Outils/tester-profils.sh
+          for interface in Fenetre Essai; do
+            xcrun swiftc -swift-version 6 -parse-as-library -target arm64-apple-macosx15.0 -typecheck \
+              Outils/Installation/Installation.swift "Outils/Installation/$interface.swift"
+          done
 
       - name: Préparer les dépendances et contrôler leurs empreintes
         run: python3 -B Outils/preparer.py --llama --modeles "$PWD/Modeles"
@@ -43,11 +47,9 @@ jobs:
         run: Outils/construire.sh --personnel --modeles "$PWD/Modeles"
 
       - name: Créer et tester le DMG
-        if: hashFiles('Outils/dmg.sh') != ''
         run: bash Outils/dmg.sh
 
       - name: Publier la version contrôlée
-        if: hashFiles('Outils/dmg.sh') != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
